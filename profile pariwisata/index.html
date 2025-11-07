@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Indonesia | Pandu Priohandoko</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <h1 class="logo">Explore<span>Indo</span></h1>
+        <ul>
+          <li><a href="#home">Beranda</a></li>
+          <li><a href="#destinasi">Destinasi</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2>Jelajahi Keindahan Alam Indonesia</h2>
+        <p>Temukan surga dunia di setiap sudut negeri kita.</p>
+        <button onclick="scrollToSection('destinasi')">Lihat Destinasi</button>
+      </div>
+    </section>
+
+    <!-- Destinasi Section -->
+    <section id="destinasi" class="destinasi">
+      <h2>Destinasi Populer</h2>
+      <div class="card-container">
+        <div class="card">
+          <img src="bali.jpeg" alt="Bali" />
+          <h3>Pantai Bali</h3>
+          <p>Menikmati matahari terbenam di pantai-pantai eksotis Bali.</p>
+        </div>
+        <div class="card">
+          <img src="borobudur.jpeg" alt="Borobudur" />
+          <h3>Candi Borobudur</h3>
+          <p>Warisan budaya dunia yang memukau di Magelang, Jawa Tengah.</p>
+        </div>
+        <div class="card">
+          <img src="rajaampat.jpeg" alt="Raja Ampat" />
+          <h3>Raja Ampat</h3>
+          <p>Surga bawah laut dengan keindahan karang dan biota lautnya.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang Section -->
+    <section id="tentang" class="tentang">
+      <h2>Tentang ExploreIndo</h2>
+      <p>
+        ExploreIndo adalah platform yang menghadirkan informasi wisata terbaik
+        di seluruh Indonesia. Kami ingin menginspirasi Anda untuk menjelajahi
+        keindahan alam dan budaya Nusantara.
+      </p>
+    </section>
+
+    <!-- Profil Section -->
+    <section id="profil" class="profil">
+      <h2>Profil Saya</h2>
+      <div class="profil-container">
+        <img src="pandu.jpg" alt="Pandu Priohandoko" class="profil-img" />
+        <div class="profil-text">
+          <h3>Pandu Priohandoko</h3>
+          <p>
+            Saya adalah seorang mahasiswa Informatika yang memiliki ketertarikan
+            pada dunia teknologi dan pariwisata digital. Saya percaya bahwa
+            inovasi teknologi dapat membantu memperkenalkan keindahan Indonesia
+            kepada dunia.
+          </p>
+          <p>
+            Melalui project <b>ExploreIndo</b>, saya ingin menggabungkan
+            kreativitas desain web dengan semangat mencintai alam dan budaya
+            Nusantara.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="kontak" class="kontak">
+      <h2>Hubungi Saya</h2>
+      <form>
+        <input type="text" placeholder="Nama Anda" required />
+        <input type="email" placeholder="Email Anda" required />
+        <textarea placeholder="Pesan Anda" rows="4" required></textarea>
+        <button type="submit">Kirim Pesan</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 ExploreIndo by Pandu Priohandoko. Semua Hak Dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
